@@ -1,0 +1,46 @@
+{
+    "flights": {
+        "AI101": {
+            "route": "Chennai -> Delhi",
+            "seats": {
+                "1A": "Alice",
+                "1B": null,
+                "1C": null,
+                "2A": null,
+                "2B": null,
+                "2C": null,
+                "3A": "sample.txt",
+                "3B": null,
+                "3C": null
+            }
+        },
+        "AI202": {
+            "route": "Bengaluru -> Mumbai",
+            "seats": {
+                "1A": "User1",
+                "1B": null,
+                "1C": null,
+                "2A": null,
+                "2B": null,
+                "2C": null,
+                "3A": null,
+                "3B": null,
+                "3C": null
+            }
+        },
+        "AI303": {
+            "route": "Hyderabad -> Kolkata",
+            "seats": {
+                "1A": null,
+                "1B": null,
+                "1C": null,
+                "2A": null,
+                "2B": null,
+                "2C": null,
+                "3A": null,
+                "3B": null,
+                "3C": null
+            }
+        }
+    }
+}
